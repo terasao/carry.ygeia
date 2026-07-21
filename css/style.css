@@ -1,0 +1,376 @@
+@charset "UTF-8";
+html{
+    font-size: 100%;
+}
+body{
+font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","BI UDPGothic",sans-serif;
+line-height: 1.7;
+color:#432 ;
+
+}
+a{text-decoration: none;}
+img{max-width: 100%;}
+.align-center{
+    text-align: center;
+}
+
+.font-english{
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:weight;
+  font-style: normal;
+  font-size: 3rem;
+        text-align: center;
+    line-height: 1.4;
+}
+
+.heading-large,.heading-medium{
+    font-size: 3rem;
+    text-align: center;
+    margin-top: 3rem;
+}
+
+
+    .page-title{
+        position: absolute;
+      top: 50%;
+      left: 50%;
+        width: 100%;
+        font-size: 3rem;
+        text-align: center;
+    line-height: 1.4;
+    color: #ffffffe2;
+    text-shadow: (2px 2px 4px rgba(0, 0, 0, 0.6));
+      animation: fadeUp 1.5s ease-out forwards;
+}
+
+@keyframes fadeUp {
+    0% {
+      opacity: 0;
+      transform: translate(-50%, -50%) translateY(30px);
+    }
+    100% {
+      opacity: 1;
+      transform: translate(-50%, -50%) translateY(0);
+    }
+  }
+
+.page-header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color:#432;
+    height: 80px;
+}
+.logoimg{
+    display: flex;
+
+}
+.logo{
+    height: 60px;
+    margin-left:16px;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+}
+.main-nav{
+display: flex;
+justify-content: center;
+gap:1rem;
+font-size: 1.3rem;
+list-style: none;
+margin-left: auto;
+margin-right: 2rem;
+margin-top: 2rem;
+}
+
+.main-nav a{color:#fff;}
+.main-nav a:hover{
+    color: #0bd;
+}
+
+.container{
+
+    width:100%;
+    height:auto;
+    background-size: cover;
+}
+
+.cover{
+    background-image: url(../image/carry.webp);
+    background-size:cover;
+    background-position: center;
+    width:100%;
+    height:500px;
+    }
+
+
+.about {
+    max-width: 736px;
+    padding: 0 1.5rem;
+    margin: 3rem auto 0;
+}
+.about p{
+    margin-bottom: 3rem;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.btn{
+    display:inline-block ;
+    font-size: 1.2rem;
+    background-color: #0bd;
+    color: #fff;
+    border-radius: 8px;
+    padding: .75rem 1.5rem;
+     transition: .5s;
+     margin-top: 2.5rem;
+}
+.btn:hover{
+   background-color: #0090aa; 
+   scale: 1.1;
+}
+
+
+.img-large{
+    width:500px;
+    height:auto;
+    margin-bottom: 1rem;
+    padding: 10px;
+    filter: drop-shadow(4px 6px 10px rgba(0, 0, 0, 0.3));
+}
+
+.img-small{
+    width:500px;
+    height: auto;
+    filter: drop-shadow(4px 6px 10px rgba(0, 0, 0, 0.3));
+}
+
+.img-third{
+    width: 350px;
+    height: auto;
+    filter: drop-shadow(4px 6px 10px rgba(0, 0, 0, 0.3));
+}
+
+/* 写真のコンテナ */
+.img-wrapper {
+display: flex;
+  justify-content:center;
+  flex-direction: column; /* 写真の下に文字を配置 */
+  align-items: center;    /* 中央揃え */  
+  text-align: center;
+  padding: 40px;
+  }
+
+  .numberone{
+    font-size:1.5rem;
+    font-style: italic;
+    text-decoration:underline 10px #fff799;
+    margin-right:200px;
+
+    
+    
+  }
+.menu-info p {
+  font-size:18px;
+  font-weight: bold;
+  color: #432;
+  text-align: center;
+}
+
+/*news*/
+.post{
+    margin-bottom:3rem;}
+    .post-title{
+        font-weight: normal;
+        margin-bottom: 1.25rem;
+    margin-left: 1rem;}
+        .post-date{
+            font-size: .875rem;
+        }
+        .post-info{
+            display: flex;
+            gap:1rem;
+            margin-bottom: 2rem;
+            margin-left: 1rem;
+        }
+        .post-cat{
+            display: flex;
+            gap:.5rem;
+            list-style:none;
+        }
+        .post-cat a{
+color: #432;
+background-color: #faf7f0;
+border-radius: 8px;
+font-size: .875rem;
+padding: .5rem;
+        }
+
+        
+        
+        .post-thumbnail{
+            margin-bottom:1.5rem;
+            width: 500px;
+            height: 400px;
+            display:block;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 8px;
+            
+        }
+        .post p{
+            margin-bottom: 1.5rem;
+            line-height:1.5;
+            margin-left: 1rem;
+        }
+
+        /*サイドバー*/
+        .side-menu{
+            list-style: none;
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        .side-menu li{
+            border-bottom: 1px solid #c9c2bc;
+        }
+        .side-menu a{
+            color: #432;
+            display: block;
+            padding: 1rem;
+        }
+        .side-menu a:hover{
+            color: #0bd;
+        }
+
+.heading-large{
+    width: 100%;
+    align-items: center;
+margin-bottom: 2rem;}
+
+.location-map{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+    .email{
+    max-width: 544px;
+    background-color: #faf7f0;
+    border-radius: 48px;
+    padding:  1.5rem 2.0rem ;
+    margin: 2rem auto 2rem;
+}
+.email p{
+    margin: 1rem 0 1rem;
+}
+
+.info{
+width: 100%;
+max-width: 544px;
+margin:auto;
+padding:0 1.5rem ;
+border-spacing: 0;
+}
+
+.info th,
+.info td{
+border-bottom:1px solid #c9c2bc;
+}
+.info th{
+text-align: left;
+font-weight: normal;
+padding: 1rem;
+}
+.info td{padding: 1rem 0;
+}
+.copyright{
+background-color: #432;
+text-align: center;
+padding: 2rem 0;
+margin-top: 6rem;
+color: #fff;
+}
+@media(min-width:800px){
+
+    .page-header{
+        padding-bottom: 1rem;
+    }
+
+    .page-title{font-size: 5rem;
+        text-align: center;
+    line-height: 1.4;}
+    
+.cover{
+    background-image: url(../image/carry.webp);
+    background-size: cover;
+    background-position: center;
+    max-width:1080px;
+    height: 800px;
+    }
+.logo{
+    display: flex;
+    height: 80px;
+    margin-left:2rem;
+    margin-bottom: 3rem;
+}
+.main-nav{
+display: flex;
+justify-content: center;
+gap:2.5rem;
+font-size: 2.0rem;
+list-style: none;
+margin-left: auto;
+margin-right: 2rem;
+margin-top: 1rem;
+}
+
+.main-nav a{color:#fff;}
+.main-nav a:hover{
+    color: #0bd;
+}
+.post-thumbnail{
+            margin-bottom:2rem;
+            width: 600px;
+            height: 400px;
+            display:block;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 8px;
+}
+.post p{
+            margin-bottom: 1.5rem;
+            line-height:2.0;
+            margin-left:auto;
+            margin-right: auto;
+            width: 888px;
+        }
+
+.img-large{
+    width: 500px;
+    height: auto;
+}
+
+.img-small{
+    width: 500px;
+    height: auto;
+}
+
+.img-third{
+    width: 500px;
+    height: auto;
+}
+.menu-info p {
+  font-size:18px;
+  font-weight: bold;
+  color: #432;
+  text-align: center;
+}
+
+.numberone{
+    font-size:1.5rem;
+    font-style: italic;
+    text-decoration:underline 10px　#fff799;
+    margin-right:300px;
+
+
+}
+}
